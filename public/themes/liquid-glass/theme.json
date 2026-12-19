@@ -1,5 +1,5 @@
 {
   "name": "Liquid Glass",
   "author": "crocoBaby",
-  "description": "灵感源自 iOS 27 液态玻璃设计语言，参数体系参考 xiaojiaenen/liquid-glass：黄金分割折射、60° 镜面高光、角度光边与棱镜色散边缘、弹簧动效，深浅双色自适应。"
+  "description": "参考 bilalgursen/liquid-glass 重构：浅色柔光网格 / 深色星夜极光背景图上的清透玻璃，可透见背景文字，配内嵌 SVG 边缘折射、Fresnel 边缘光与按压弹簧白光，深浅双色自适应。"
 }
